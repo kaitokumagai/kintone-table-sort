@@ -1,0 +1,11 @@
+{
+  "app": "144",
+  "scope": "ALL",
+  "desktop": {
+    "js": ["./dist/SRWiki.js"],
+    "css": []
+  },
+  "mobile": {
+    "js": []
+  }
+}

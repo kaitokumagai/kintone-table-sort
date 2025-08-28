@@ -1,0 +1,64 @@
+{
+  "name": "sample-kintone-webpack",
+  "version": "1.0.0",
+  "description": "sample code for kintone customize using webpack,babel",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack",
+    "lint": "eslint src/**/*.js",
+    "fix": "eslint src/**/*.js --fix",
+    "upload": "babel-node --presets @babel/env -r dotenv/config uploader.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yokotaso/sample-kintone-webpack.git"
+  },
+  "keywords": [
+    "kintone",
+    "webpack",
+    "babel"
+  ],
+  "author": "Tomoya Yokota",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yokotaso/sample-kintone-webpack/issues"
+  },
+  "homepage": "https://github.com/yokotaso/sample-kintone-webpack#readme",
+  "devDependencies": {
+    "@babel/core": "^7.28.3",
+    "@babel/node": "^7.23.9",
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-typescript": "^7.24.1",
+    "@cybozu/eslint-config": "^22.0.2",
+    "@kintone/customize-uploader": "^8.0.9",
+    "@kintone/dts-gen": "^8.0.8",
+    "@types/jquery": "^3.5.32",
+    "@types/react": "^18.2.69",
+    "@types/react-dom": "^18.2.22",
+    "@typescript-eslint/eslint-plugin": "^7.3.1",
+    "@typescript-eslint/parser": "^7.3.1",
+    "babel-loader": "^9.2.1",
+    "core-js": "^3.45.0",
+    "dotenv": "^16.4.5",
+    "env-cmd": "^10.1.0",
+    "eslint": "^8.57.0",
+    "glob": "^10.3.10",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.9.2",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "@kintone/rest-api-client": "^5.4.0",
+    "github-markdown-css": "^5.8.1",
+    "highlight.js": "^11.11.1",
+    "jquery": "^3.7.1",
+    "kintone-ui-component": "^1.22.0",
+    "marked": "^16.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
